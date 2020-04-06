@@ -27,5 +27,8 @@ ConsolePort leverages your left stick for multiple things in the game, including
 ![left stick calibration](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/calibrate-stick.png)
 
 ### Calibrate buttons
-To calibrate buttons, simply **press each requested button 3 times in a row**. In this image below, you can see the calibration prompt for the down button on the directional pad. The center field will tell you which keyboard key your controller button is mapped to emulate. While ConsolePort is active, this key will be reserved for your controller. Disabling the addon will restore any underlying binding set for that particular key.
+To calibrate buttons, simply **press each requested button 3 times in a row**. In this image below, you can see the calibration prompt for the down button on the directional pad. The center field will tell you which keyboard key your controller button is mapped to emulate.
+
+**NOTE:** While ConsolePort is active, this key will be reserved for your controller. Disabling the addon will restore any underlying binding for that particular key. You can customise your input mapper to reduce conflicts with your keyboard or operating system.
+
 ![left stick calibration](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/calibrate-buttons.png)
