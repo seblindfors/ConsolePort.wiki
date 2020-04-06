@@ -10,7 +10,9 @@
 To learn how to install ConsolePort, please refer to [Wowhead's guide on how to install AddOns](https://www.wowhead.com/addons-how-to-install-and-maintain). When you have installed [the latest release of ConsolePort](https://www.curseforge.com/wow/addons/console-port), and configured your controller and input mapper, you're ready to start the game.
 
 ## Select controller layout
-When you log in with ConsolePort installed for the first time, you'll be asked to select a controller layout. This is a purely cosmetic choice, however you should choose the layout that most closely resembles your controller. The layout you choose also comes with pre-configured settings that may be slightly different for each layout. If you choose the wrong layout, or swap to a different controller, you can use the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp type** to open this menu again.
+When you log in with ConsolePort installed for the first time, you'll be asked to select a controller layout. This is a purely cosmetic choice, however you should choose the layout that most closely resembles your controller. The layout you choose also comes with pre-configured settings that may be slightly different for each layout.
+
+**NOTE:** If you choose the wrong layout, or swap to a different controller, you can use the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp type** to open this menu again.
 
 ![controller select screen](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/controller-select.png)
 
