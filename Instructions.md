@@ -9,14 +9,14 @@
 # Installation
 To learn how to install ConsolePort, please refer to [Wowhead's guide on how to install AddOns](https://www.wowhead.com/addons-how-to-install-and-maintain). When you have installed [the latest release of ConsolePort](https://www.curseforge.com/wow/addons/console-port), and configured your controller and input mapper, you're ready to start the game.
 
-## Select controller layout
+## Select controller layout (optional)
 When you log in with ConsolePort installed for the first time, you'll be asked to select a controller layout. This is a purely cosmetic choice, however you should choose the layout that most closely resembles your controller. The layout you choose also comes with pre-configured settings that may be slightly different for each layout.
 
 **NOTE:** If you choose the wrong layout, or swap to a different controller, you can use the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp type** to open this menu again.
 
 ![controller select screen](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/controller-select.png)
 
-## Calibration
+## Calibration (required)
 Calibration data is used to convert your controller's input into in-game bindings. It's a simple process of pressing the different buttons on your controller in order to notify ConsolePort what your input mapper is set up to do. This step cannot be skipped.
 
 **NOTE:** If you don't know whether your controller map is enabled, look at the small indicator in the bottom-left corner of the calibration wizard. It will light up in green when input from your controller is recognised. If your controller is recognised by the game, but does not work properly (buttons are incorrectly mapped, perform unexpected actions, etc.) then you can always recalibrate your controller by using the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp recalibrate**.
@@ -34,3 +34,9 @@ To calibrate buttons, simply **press each requested button 3 times in a row**. I
 **NOTE:** While ConsolePort is active, this key will be reserved for your controller. Disabling the addon will restore any underlying binding for that particular key. You can customise your input mapper to reduce conflicts with your keyboard or operating system.
 
 ![left stick calibration](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/calibrate-buttons.png)
+
+### Configure bindings 
+After you have selected a controller layout, and finished calibration, you're all set. Congratulations!  
+On a fresh installation, your controller will not have any in-game bindings configured. It's recommended to start with the default binding layout, and then customise from there. The default layout is based on countless hours of play-testing and user feedback.
+
+![no bindings popup](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/no-bindings-popup.png)
