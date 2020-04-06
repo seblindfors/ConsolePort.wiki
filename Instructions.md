@@ -17,11 +17,15 @@ When you log in with ConsolePort installed for the first time, you'll be asked t
 ## Calibration
 Calibration data is used to convert your controller's input into in-game bindings. It's a simple process of pressing the different buttons on your controller in order to notify ConsolePort what your input mapper is set up to do. This step cannot be skipped.
 
-**NOTE:** If you don't know whether your controller map is enabled, look at the small indicator in the bottom-left corner of the calibration wizard. It will light up in green when input from your controller is recognized. If your controller is recognised by the game, but does not work properly (buttons are incorrectly mapped, perform unexpected actions, etc.) then you can always recalibrate your controller by using the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp recalibrate**.
+**NOTE:** If you don't know whether your controller map is enabled, look at the small indicator in the bottom-left corner of the calibration wizard. It will light up in green when input from your controller is recognised. If your controller is recognised by the game, but does not work properly (buttons are incorrectly mapped, perform unexpected actions, etc.) then you can always recalibrate your controller by using the [chat command](https://wow.gamepedia.com/Macro_commands) **/cp recalibrate**.
 
-### Calibrating movement and radial menus
+### Calibrate movement and radial menus
 ConsolePort leverages your left stick for multiple things in the game, including movement and radial menus. ConsolePort expects default **WASD** as your left stick input, but you can also use your own custom setup to avoid conflicts.
 
 **NOTE:** You don't need to customise your input mapper if you're using a **DVORAK** or **AZERTY** keyboard layout to match your usual movement keys. If you're using [WoWmapper](https://github.com/topher-au/WoWmapper), we recommend leaving these settings on default, to have access to 16x radial menus.
 
 ![left stick calibration](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/calibrate-stick.png)
+
+### Calibrate buttons
+To calibrate buttons, simply **press each requested button 3 times in a row**. In this image below, you can see the calibration prompt for the down button on the directional pad. The center field will tell you which keyboard key your controller button is mapped to emulate. While ConsolePort is active, this key will be reserved for your controller. Disabling the addon will restore any underlying binding set for that particular key.
+![left stick calibration](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/calibrate-buttons.png)
