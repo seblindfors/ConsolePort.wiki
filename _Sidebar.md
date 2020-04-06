@@ -1,4 +1,4 @@
-[![Download](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/button-download.png)](https://www.curseforge.com/wow/addons/console-port)
+[![Download](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/button-download.png)](https://www.curseforge.com/wow/addons/console-port/files)
 
 [![Discord server](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/button-discord.png)](https://discord.gg/AWeHd48)
 
