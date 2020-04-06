@@ -42,4 +42,4 @@ You can now move around using your left stick, and control your mouse/camera wit
 ![no bindings popup](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/no-bindings-popup.png)  
 ...but your buttons don't do anything yet. On a fresh installation, your in-game bindings are not yet configured for your controller. It's recommended to start with the default binding layout, and then customise from there. The default layout is based on countless hours of play-testing and user feedback. 
 
-Continue to configuration >>
+[Continue to configuration >>](../Configuration)
