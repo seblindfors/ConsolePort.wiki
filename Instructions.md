@@ -6,8 +6,6 @@
 
 **IMPORTANT:** ConsolePort requires third-party software for keyboard and mouse emulation. World of Warcraft cannot recognise the raw input from your controller. If you have a normal setup (an Xbox One or PS4 controller on Windows 10) we recommend using [WoWmapper](https://github.com/topher-au/WoWmapper/releases), for a simple plug-and-play experience. Using third-party software is not prohibited as long as it doesn't automate your gameplay.
 
- A very common complaint is "all my buttons open my bags" from users who skipped calibration.
-
 # Installation
 To learn how to install WoW AddOns, please refer to [Wowhead's guide on how to install AddOns](https://www.wowhead.com/addons-how-to-install-and-maintain). When you have installed [the latest release of ConsolePort](https://www.curseforge.com/wow/addons/console-port), and configured your controller and input mapper, you're ready to start the game.
 
