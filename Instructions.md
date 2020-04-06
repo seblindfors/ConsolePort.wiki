@@ -40,6 +40,6 @@ After you have selected a controller layout, and finished calibration, you're al
 You can now move around using your left stick, and control your mouse/camera with the right stick... 
 
 ![no bindings popup](https://raw.githubusercontent.com/seblindfors/ConsolePort/master/Wiki/no-bindings-popup.png)  
-...but your buttons don't do anything yet. On a fresh installation, your controller will not have any in-game bindings configured. It's recommended to start with the default binding layout, and then customise from there. The default layout is based on countless hours of play-testing and user feedback. 
+...but your buttons don't do anything yet. On a fresh installation, your in-game bindings are not yet configured for your controller. It's recommended to start with the default binding layout, and then customise from there. The default layout is based on countless hours of play-testing and user feedback. 
 
-Please click here to learn how to customise your bindings.
+Continue to configuration >>
